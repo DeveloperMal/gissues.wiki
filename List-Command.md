@@ -11,7 +11,7 @@ giss [REPONAME] list [OPTIONS]
 An example of a basic `list` command usage is:
 
 ```
-giss nodejs/node list
+$> giss nodejs/node list
 ```
 
 ```
@@ -80,6 +80,7 @@ TAGS: [tools]
 
 ```
 
+***
 
 ## Navigating Through Pages
 
@@ -91,7 +92,7 @@ To control the page that is displayed by the `list` command use the `-p` or `--p
 **EXAMPLES**
 
 ```
-giss nodejs/node list --page 25
+$> giss nodejs/node list --page 25
 ```
 
 ```
@@ -160,7 +161,7 @@ TAGS: [test], [V8]
 ```
 
 ```
-giss nodejs/node list -p 13
+$> giss nodejs/node list -p 13
 ```
 
 ```
@@ -230,7 +231,7 @@ TAGS: [v4.x], [V8]
 ```
 
 
-
+***
 
 
 ## Limit Number of Issues Shown
@@ -242,7 +243,7 @@ Provide the `-d` option with the number of issues you want displayed on each pag
 **EXAMPLES**
  
 ```
-giss nodejs/node list --display 3
+$> giss nodejs/node list --display 3
 ```
 
 ```
@@ -270,7 +271,7 @@ TAGS: [os x], [V8_inspector]
 ```
 
 ```
-giss nodejs/node list -d 7
+$> giss nodejs/node list -d 7
 ```
 
 ```
@@ -330,7 +331,7 @@ use the `-s` or `--status` option. The `-s` option accepts the values of OPEN, C
 **EXAMPLES**
 
 ```
-giss nodejs/node list --status closed
+$> giss nodejs/node list --status closed
 ```
 
 ```
@@ -341,7 +342,7 @@ COMMENTS: 6
 TAGS: [module], [question], [V8]
 
 
-<closed>[#7984] Question: how to improve performances for proxies?
+<open>[#7984] Question: how to improve performances for proxies?
 BY: fundon [08/05/16 @ 04:06]
 COMMENTS: 2
 TAGS: [V8]
@@ -358,31 +359,132 @@ TAGS: [duplicate], [repl], [windows]
 
 
 ```
-giss nodejs/node list --s all
+$> giss nodejs/node list --s all
 ```
 
 ```
+== PAGE 1 OUT OF 2409 ==== nodejs/node ==
+<closed>[#7993] import statements not supported - why, tell me why!
+BY: tomitrescak [08/06/16 @ 10:50]
+COMMENTS: 6
+TAGS: [module], [question], [V8]
+
+
+<open>[#7984] Question: how to improve performances for proxies?
+BY: fundon [08/05/16 @ 04:06]
+COMMENTS: 2
+TAGS: [V8]
+
+
+<closed>[#7979] REPL doesn't return any value
+BY: zccz14 [08/04/16 @ 14:51]
+COMMENTS: 1
+TAGS: [duplicate], [repl], [windows]
+
+
+== PAGE 1 OUT OF 2409 ==== nodejs/node ==
+
 ```
+
+***
 
 ## Filter Issues by Labels
 
-Labels are put on issues to categorize and organize issues. Labels give information about the issue or what the issue covers. You can filter the output of the `list` command to show issues with certain labels on them. Use the `-l` or `--label` option to specify which labels should be looked for. You can specify multiple labels by using the `-l` or `--label` option many times.
+Labels are put on issues to categorize and organize issues. Labels give information about the issue or what the issue covers. You can filter the output of the `list` command to show issues with certain labels on them. Use the `-l` or `--label` option to specify which labels should be looked for. You can specify multiple labels by using the `-l` or `--label` option many times. 
+
+If the label contains spaces surround it with double quotes. `"label with spaces"`
 
 **EXAMPLES**
 
 ```
-giss nodejs/node list --label doc
+$> giss nodejs/node list --label doc
 ```
 
 ```
+== PAGE 1 OUT OF 0 ==== kennethreitz/requests ==
+ERROR:  Page Not Found: 1
+(gissvenv)[hertz: ~/Projects/gissues]$: giss nodejs/node list -d 5 --label doc== PAGE 1 OUT OF 19 ==== nodejs/node ==
+<open>[#8007] Should we include a downloadable archive of the documentation?
+BY: TheAlphaNerd [08/07/16 @ 17:41]
+COMMENTS: 1
+TAGS: [doc]
+
+
+<open>[#8005] doc: fix typo in vm.runInNewContext() description
+BY: lpinca [08/07/16 @ 10:06]
+COMMENTS: 4
+TAGS: [doc], [vm]
+
+
+<open>[#7997] docs(cluster): message event docs slightly wrong/confusing
+BY: zbjornson [08/06/16 @ 17:53]
+COMMENTS: 0
+TAGS: [cluster], [doc]
+
+
+<open>[#7996] meta: clarify collaborators & ctc members relationships
+BY: yorkie [08/06/16 @ 16:09]
+COMMENTS: 8
+TAGS: [doc], [meta]
+
+
+<open>[#7995] doc: reword ambigous docs for socket.setNoDelay
+BY: Xerkus [08/06/16 @ 14:52]
+COMMENTS: 0
+TAGS: [doc], [net]
+
+
+== PAGE 1 OUT OF 19 ==== nodejs/node ==
+
 ```
 
 ```
-giss nodejs/node list -l discuss -l "feature requests"
+$> giss nodejs/node list -l discuss -l "feature request"
 ```
 
 ```
+== PAGE 1 OUT OF 1 ==== nodejs/node ==
+<open>[#6677] discuss: have glob function is `fs` or `path` API
+BY: eljefedelrodeodeljefe [05/10/16 @ 17:46]
+COMMENTS: 10
+TAGS: [discuss], [feature request], [fs], [libuv]
+
+
+<open>[#6339] http's 'upgrade' event should be handled one handler at a time
+BY: SEAPUNK [04/21/16 @ 22:04]
+COMMENTS: 20
+TAGS: [discuss], [feature request], [http]
+
+
+<open>[#2849] Net api servers bind to all configured network interface IPs by default (insecure)
+BY: sevoma [09/14/15 @ 00:32]
+COMMENTS: 3
+TAGS: [discuss], [feature request], [http], [security], [semver-major]
+
+
+<open>[#2298] fs: expose scatter/gather syscalls writev() and readv()
+BY: reqshark [08/04/15 @ 14:56]
+COMMENTS: 2
+TAGS: [discuss], [feature request], [fs]
+
+
+<open>[#1999] Improve Path.parse / Path.format combo
+BY: ivan-kleshnin [06/17/15 @ 08:54]
+COMMENTS: 3
+TAGS: [discuss], [feature request], [path]
+
+
+<open>[#1873] http.OutgoingMessage headers API
+BY: ChALkeR [06/02/15 @ 18:58]
+COMMENTS: 14
+TAGS: [discuss], [feature request], [http]
+
+
+== PAGE 1 OUT OF 1 ==== nodejs/node ==
+
 ```
+
+
 
 
 
