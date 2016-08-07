@@ -6,7 +6,7 @@ Home
 
 ### User Manual
 
-- Quick Start
+Quick Start
 
 
 ***
