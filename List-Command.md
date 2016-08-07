@@ -371,14 +371,14 @@ Labels are put on issues to categorize and organize issues. Labels give informat
 **EXAMPLES**
 
 ```
-giss nodejs/node list --label 
+giss nodejs/node list --label doc
 ```
 
 ```
 ```
 
 ```
-giss nodejs/node list -l 
+giss nodejs/node list -l discuss -l "feature requests"
 ```
 
 ```
