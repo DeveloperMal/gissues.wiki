@@ -8,7 +8,7 @@ Home
 
 Quick Start
 
-List Command
+[List Command](https://github.com/DeveloperMal/gissues/wiki/List-Command)
 
 Show Command
 
