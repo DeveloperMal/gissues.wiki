@@ -8,6 +8,17 @@ Home
 
 Quick Start
 
+List Command
+
+Show Command
+
+Make Command
+
+Edit Command
+
+Comment Command
+
+Open/Close Command
 
 ***
 
