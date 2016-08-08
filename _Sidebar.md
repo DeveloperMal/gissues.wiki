@@ -25,5 +25,5 @@ Comment Command
 
 ### Developer Manual
 
-Getting Started
+[Getting Started](https://github.com/DeveloperMal/gissues/wiki/Getting-Started-Developing)
 
