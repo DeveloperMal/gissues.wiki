@@ -18,7 +18,7 @@ Edit Command
 
 Comment Command
 
-Open/Close Command
+[Open/Close Command](https://github.com/DeveloperMal/gissues/wiki/Open-Close-Command)
 
 ***
 
