@@ -6,7 +6,7 @@ Home
 
 ### User Manual
 
-Quick Start
+[Quick Start](https://github.com/DeveloperMal/gissues/wiki/Quick-Start)
 
 [List Command](https://github.com/DeveloperMal/gissues/wiki/List-Command)
 
