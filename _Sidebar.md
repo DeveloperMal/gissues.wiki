@@ -10,7 +10,7 @@ Quick Start
 
 [List Command](https://github.com/DeveloperMal/gissues/wiki/List-Command)
 
-Show Command
+[Show Command](https://github.com/DeveloperMal/gissues/wiki/Show-Command)
 
 Make Command
 
