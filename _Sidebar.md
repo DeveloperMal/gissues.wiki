@@ -12,7 +12,7 @@ Quick Start
 
 [Show Command](https://github.com/DeveloperMal/gissues/wiki/Show-Command)
 
-Make Command
+[Make Command](https://github.com/DeveloperMal/gissues/wiki/Make-Command)
 
 Edit Command
 
