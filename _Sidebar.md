@@ -1,6 +1,6 @@
 # Gissues
 
-Home 
+[Home](https://github.com/DeveloperMal/gissues/wiki) 
 
 ***
 
