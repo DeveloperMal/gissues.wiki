@@ -28,6 +28,8 @@ $> giss DeveloperMal/gisses make -t "Add color to output"
 
 To make writing an issue body easy and fast Gissues uses the default Nano command line text editor when editing long bodies of text. When the Nano editor comes up you write the body of the comment below the header. If you accidentally put text in the header it will not be a part of the issue's body.
 
+Make sure to save the file with `Ctrl-O` then exit Nano with `Ctrl-X`
+
 ```
   GNU nano 2.2.6            File: /tmp/tmpz2m5j2f0                                
 
